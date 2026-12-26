@@ -28,6 +28,8 @@ Checked December 2026 against Blender 5.3.1. Bundled scripts were run with the `
 | `scripts/bake_maps.py` | High→low bake, base color/ORM/Unity mask/both normal conventions, GLB |
 | `scripts/check_textures.py` | PBR ranges, flat roughness, broken normal maps |
 
+`<skill>` below means the folder that holds this file.
+
 Run: `blender -b asset.blend -P <skill>/scripts/audit_asset.py -- --tex-res 2048` or, with the wheel, `python <skill>/scripts/audit_asset.py --input asset.blend`. Each file's header lists its options. No script saves over the source file.
 
 ---

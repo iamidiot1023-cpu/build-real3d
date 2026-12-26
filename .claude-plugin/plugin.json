@@ -1,0 +1,14 @@
+{
+  "name": "build-real3d",
+  "displayName": "Build Real 3D",
+  "version": "2.1.0",
+  "description": "Make, review and improve ultra-realistic, game-ready 3D models in Blender, with a render-and-critique workflow and scripts for auditing, layered materials and baking.",
+  "author": {
+    "name": "iamidiot1023-cpu",
+    "url": "https://github.com/iamidiot1023-cpu"
+  },
+  "homepage": "https://github.com/iamidiot1023-cpu/build-real3d",
+  "repository": "https://github.com/iamidiot1023-cpu/build-real3d",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["blender", "3d", "game-assets", "pbr", "texturing", "baking"]
+}
